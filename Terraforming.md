@@ -3,7 +3,7 @@
 - le terrain est une grille dont chacun des carrés a les attributs suivants :
 1. Altitude
 
-- Quand on élève/abaisse une zone :
+Quand on élève/abaisse une zone :
 
 L'élévation peut être aléatoirement de type :
 * **ponctuelle** : ne concerne que le carré choisi,
